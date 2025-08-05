@@ -78,9 +78,9 @@ export const notificationImages = [notification4, notification3, notification2];
 export const companyLogos = [yourlogo, yourlogo, yourlogo, yourlogo, yourlogo];
 
 export const brainwaveServices = [
-  "Photo generating",
-  "Photo enhance",
-  "Seamless Integration",
+  "36V Li-ion Battery",
+  "35-40km Range",
+  "25km/hr Speed",
 ];
 
 export const brainwaveServicesIcons = [
@@ -94,111 +94,111 @@ export const brainwaveServicesIcons = [
 export const roadmap = [
   {
     id: "0",
-    title: "Voice recognition",
-    text: "Enable the chatbot to understand and respond to voice commands, making it easier for users to interact with the app hands-free.",
-    date: "May 2023",
+    title: "Quality & Accessibility",
+    text: "GoVV's rigorous QA and high-grade components ensure every ride is safe and durable. Cost-efficient design and expansive service network make electric mobility truly accessible.",
+    date: "2024",
     status: "done",
     imageUrl: roadmap1,
     colorful: true,
   },
   {
     id: "1",
-    title: "Gamification",
-    text: "Add game-like elements, such as badges or leaderboards, to incentivize users to engage with the chatbot more frequently.",
-    date: "May 2023",
-    status: "progress",
+    title: "Innovative Design",
+    text: "Modular frame and long-lasting rechargeable battery system deliver unmatched adaptability and ease of use. Sleek ergonomics and integrated smart interface elevate rider experience.",
+    date: "2024",
+    status: "done",
     imageUrl: roadmap2,
   },
   {
     id: "2",
-    title: "Chatbot customization",
-    text: "Allow users to customize the chatbot's appearance and behavior, making it more engaging and fun to interact with.",
-    date: "May 2023",
+    title: "Environmental Protection",
+    text: "Zero-emission rides and recyclable materials. Reducing urban pollution and promoting sustainable manufacturing to power cleaner commutes.",
+    date: "2024",
     status: "done",
     imageUrl: roadmap3,
   },
   {
     id: "3",
-    title: "Integration with APIs",
-    text: "Allow the chatbot to access external data sources, such as weather APIs or news APIs, to provide more relevant recommendations.",
-    date: "May 2023",
+    title: "Smart Mobility Platform",
+    text: "Comprehensive e-mobility ecosystem with fleet-management software, charging hubs, and unified smart-mobility platform for seamless travel.",
+    date: "2024",
     status: "progress",
     imageUrl: roadmap4,
   },
 ];
 
 export const collabText =
-  "With smart automation and top-notch security, it's the perfect solution for teams looking to work smarter.";
+  "Engineered to address India's acute urban transport challenges at scale. Our rugged, zero-emission vehicles and unified smart-mobility platform deliver seamless, cost-effective travel while driving down carbon footprints.";
 
 export const collabContent = [
   {
     id: "0",
-    title: "Seamless Integration",
+    title: "Last Mile Connectivity",
     text: collabText,
   },
   {
     id: "1",
-    title: "Smart Automation",
+    title: "Zero Emissions",
   },
   {
     id: "2",
-    title: "Top-notch Security",
+    title: "Smart Fleet Management",
   },
 ];
 
 export const collabApps = [
   {
     id: "0",
-    title: "Figma",
+    title: "Universities",
     icon: figma,
     width: 26,
     height: 36,
   },
   {
     id: "1",
-    title: "Notion",
+    title: "Tech Parks",
     icon: notion,
     width: 34,
     height: 36,
   },
   {
     id: "2",
-    title: "Discord",
+    title: "Campuses",
     icon: discord,
     width: 36,
     height: 28,
   },
   {
     id: "3",
-    title: "Slack",
+    title: "Institutions",
     icon: slack,
     width: 34,
     height: 35,
   },
   {
     id: "4",
-    title: "Photoshop",
+    title: "Corporate",
     icon: photoshop,
     width: 34,
     height: 34,
   },
   {
     id: "5",
-    title: "Protopie",
+    title: "Urban Areas",
     icon: protopie,
     width: 34,
     height: 34,
   },
   {
     id: "6",
-    title: "Framer",
+    title: "Peri-urban",
     icon: framer,
     width: 26,
     height: 34,
   },
   {
     id: "7",
-    title: "Raindrop",
+    title: "Smart Cities",
     icon: raindrop,
     width: 38,
     height: 32,
@@ -208,35 +208,35 @@ export const collabApps = [
 export const pricing = [
   {
     id: "0",
-    title: "Basic",
-    description: "AI chatbot, personalized recommendations",
-    price: "0",
+    title: "Campus Rider",
+    description: "Compact e-cycle for campus mobility",
+    price: "Contact",
     features: [
-      "An AI chatbot that can understand your queries",
-      "Personalized recommendations based on your preferences",
-      "Ability to explore the app and its features without any cost",
+      "36V Li-ion Battery with 35-40km range",
+      "25km/hr speed with pedal assist",
+      "Steel step-through frame with front suspension",
     ],
   },
   {
     id: "1",
-    title: "Premium",
-    description: "Advanced AI chatbot, priority support, analytics dashboard",
-    price: "9.99",
+    title: "Fleet Solution",
+    description: "Smart fleet management for institutions",
+    price: "Contact",
     features: [
-      "An advanced AI chatbot that can understand complex queries",
-      "An analytics dashboard to track your conversations",
-      "Priority support to solve issues quickly",
+      "Comprehensive fleet management software",
+      "Charging hub infrastructure",
+      "Real-time tracking and analytics",
     ],
   },
   {
     id: "2",
     title: "Enterprise",
-    description: "Custom AI chatbot, advanced analytics, dedicated account",
+    description: "Custom solutions for large deployments",
     price: null,
     features: [
-      "An AI chatbot that can understand your queries",
-      "Personalized recommendations based on your preferences",
-      "Ability to explore the app and its features without any cost",
+      "Custom fleet management solutions",
+      "Dedicated support and maintenance",
+      "Strategic partnership opportunities",
     ],
   },
 ];
@@ -244,16 +244,16 @@ export const pricing = [
 export const benefits = [
   {
     id: "0",
-    title: "Ask anything",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "Quality & Accessibility",
+    text: "Rigorous QA and high-grade components ensure every ride is safe and durable. Cost-efficient design makes electric mobility truly accessible.",
     backgroundUrl: "./src/assets/benefits/card-1.svg",
     iconUrl: benefitIcon1,
     imageUrl: benefitImage2,
   },
   {
     id: "1",
-    title: "Improve everyday",
-    text: "The app uses natural language processing to understand user queries and provide accurate and relevant responses.",
+    title: "Innovative Design",
+    text: "Modular frame and long-lasting rechargeable battery system deliver unmatched adaptability and ease of use with sleek ergonomics.",
     backgroundUrl: "./src/assets/benefits/card-2.svg",
     iconUrl: benefitIcon2,
     imageUrl: benefitImage2,
@@ -261,16 +261,16 @@ export const benefits = [
   },
   {
     id: "2",
-    title: "Connect everywhere",
-    text: "Connect with the AI chatbot from anywhere, on any device, making it more accessible and convenient.",
+    title: "Environmental Protection",
+    text: "Zero-emission rides and recyclable materials. Reducing urban pollution and promoting sustainable manufacturing for cleaner commutes.",
     backgroundUrl: "./src/assets/benefits/card-3.svg",
     iconUrl: benefitIcon3,
     imageUrl: benefitImage2,
   },
   {
     id: "3",
-    title: "Fast responding",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "Smart Technology",
+    text: "App-enabled ride tracking, integrated smart interface, and fleet management software for seamless campus mobility.",
     backgroundUrl: "./src/assets/benefits/card-4.svg",
     iconUrl: benefitIcon4,
     imageUrl: benefitImage2,
@@ -278,16 +278,16 @@ export const benefits = [
   },
   {
     id: "4",
-    title: "Ask anything",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "Last Mile Connectivity",
+    text: "Addressing India's acute urban transport challenges with comprehensive e-mobility ecosystem for universities and tech parks.",
     backgroundUrl: "./src/assets/benefits/card-5.svg",
     iconUrl: benefitIcon1,
     imageUrl: benefitImage2,
   },
   {
     id: "5",
-    title: "Improve everyday",
-    text: "The app uses natural language processing to understand user queries and provide accurate and relevant responses.",
+    title: "Durability & Safety",
+    text: "Steel step-through frame, dual disc brakes, LED lighting with horn, and dust-proof pedal assist sensor for reliable performance.",
     backgroundUrl: "./src/assets/benefits/card-6.svg",
     iconUrl: benefitIcon2,
     imageUrl: benefitImage2,

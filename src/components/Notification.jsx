@@ -6,7 +6,7 @@ const Notification = ({ className, title }) => {
     <div
       className={`${
         className || ""
-      } flex items-center p-4 pr-6 bg-n-9/40 backdrop-blur border border-n-1/10 rounded-2xl gap-5`}
+      } flex items-center p-4 pr-6 bg-light-9/40 backdrop-blur border border-light-1/10 rounded-2xl gap-5`}
     >
       <img
         src={notification1}
@@ -24,7 +24,7 @@ const Notification = ({ className, title }) => {
             {notificationImages.map((item, index) => (
               <li
                 key={index}
-                className="flex w-6 h-6 border-2 border-n-12 rounded-full overflow-hidden"
+                className="flex w-6 h-6 border-2 border-light-12 rounded-full overflow-hidden"
               >
                 <img
                   src={item}
@@ -36,7 +36,7 @@ const Notification = ({ className, title }) => {
               </li>
             ))}
           </ul>
-          <div className="body-2 text-n-13">1m ago</div>
+          <div className="body-2 text-light-13">1m ago</div>
         </div>
       </div>
     </div>
